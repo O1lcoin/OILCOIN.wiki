@@ -4,6 +4,9 @@ Welcome to the OILCOIN wiki!
                                                  Created by John D Furrh 
 
 
+OILCOIN get it's price from the current price of a barrel of OIL.  And is designed to trade very heavily. 
+
+This is a very brief explanation of the OILCOIN and how it works 
 
 Starting with a simple design page that brings in RSS feed of the prices of OIL in different countries .  Now this give you your base for worth. It rounds up and rounds down 50+ Round up 49- round down,Each country would round up or down to nearest US dollar.
 So you might have for example
